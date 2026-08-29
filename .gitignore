@@ -4,3 +4,4 @@ build/
 compiled_res.zip
 *.apk
 *.dex
+android.jar
