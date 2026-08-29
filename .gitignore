@@ -1,0 +1,6 @@
+classes/
+gen/
+build/
+compiled_res.zip
+*.apk
+*.dex
